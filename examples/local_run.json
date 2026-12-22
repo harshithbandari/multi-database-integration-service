@@ -1,0 +1,63 @@
+{
+  "checks": {
+    "all_seed_events_applied": true,
+    "checkpoint_matches_source": true,
+    "customer_update_visible": true,
+    "empty_replay": true,
+    "five_customers_ten_orders_nineteen_items": true,
+    "only_two_updates_applied_after_restart": true,
+    "order_totals_reconciled": true,
+    "order_update_visible": true,
+    "removed_line_deleted": true
+  },
+  "execution_mode": "local SQLite JSON source + HTTP REST + SQLite normalized destination",
+  "final_summary": {
+    "checkpoint": {
+      "event_id": 17,
+      "updated_at": "2026-12-22T20:01:21.081121Z"
+    },
+    "counts": {
+      "customers": 5,
+      "order_items": 19,
+      "orders": 10,
+      "total_order_cents": 178800
+    }
+  },
+  "incremental_sync": {
+    "applied_events": 2,
+    "checkpoint": {
+      "event_id": 17,
+      "updated_at": "2026-12-22T20:01:21.081121Z"
+    },
+    "pages": 1
+  },
+  "initial_summary": {
+    "checkpoint": {
+      "event_id": 15,
+      "updated_at": "2026-12-22T20:01:21.039914Z"
+    },
+    "counts": {
+      "customers": 5,
+      "order_items": 20,
+      "orders": 10,
+      "total_order_cents": 183000
+    }
+  },
+  "initial_sync": {
+    "applied_events": 15,
+    "checkpoint": {
+      "event_id": 15,
+      "updated_at": "2026-12-22T20:01:21.039914Z"
+    },
+    "pages": 4
+  },
+  "no_change_sync": {
+    "applied_events": 0,
+    "checkpoint": {
+      "event_id": 17,
+      "updated_at": "2026-12-22T20:01:21.081121Z"
+    },
+    "pages": 0
+  },
+  "seeded_events": 15
+}

@@ -1,0 +1,4 @@
+s............                                                            [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_database_stack.py:19: Set isolated TEST_POSTGRES_DSN and TEST_MONGODB_URI to verify actual databases
+12 passed, 1 skipped in 1.51s
